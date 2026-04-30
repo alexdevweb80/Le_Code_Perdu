@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Le Code Perdu — Introduction</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=VT323&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/intro.css" />
+</head>
+
+<body>
+
+  <!-- Arrière-plan -->
+  <div class="bg"></div>
+  <div class="scanlines"></div>
+  <div class="noise"></div>
+  <div class="vignette"></div>
+
+  <!-- Coins -->
+  <div class="corner corner-tl"></div>
+  <div class="corner corner-tr"></div>
+  <div class="corner corner-bl"></div>
+  <div class="corner corner-br"></div>
+
+  <!-- HUD supérieur -->
+  <div class="hud-top">
+    <span>SYS://CODE_PERDU v4.2.1 — <span class="blink">█</span></span>
+    <span id="hud-time">--:--:--</span>
+  </div>
+
+  <!-- HUD inférieur -->
+  <div class="hud-bottom">
+    <span>DOSSIER: ARCHIVE_FANTÔME_v1 | CLASSIFIÉ NIVEAU ██</span>
+    <span>[ESPACE] Suivant &nbsp;|&nbsp; [ÉCHAP] Passer</span>
+  </div>
+
+  <!-- Curseur -->
+  <div class="cursor" id="cursor"></div>
+
+  <!-- Écran principal -->
+  <div class="screen" id="mainScreen">
+
+    <!-- Fenêtre terminal -->
+    <div class="terminal-window">
+
+      <!-- Barre de titre -->
+      <div class="terminal-header">
+        <div class="terminal-controls">
+          <span class="ctrl ctrl-red"></span>
+          <span class="ctrl ctrl-yellow"></span>
+          <span class="ctrl ctrl-green"></span>
+        </div>
+        <div class="terminal-sep"></div>
+        <span class="terminal-chapter" id="terminal-chapter">INIT</span>
+        <div class="terminal-sep"></div>
+        <span class="terminal-path" id="terminal-title">root@nexus:~/archives</span>
+        <div class="terminal-sep"></div>
+        <span class="terminal-live"><span class="blink">●</span> LIVE</span>
+      </div>
+
+      <!-- Corps scrollable -->
+      <div class="terminal-body" id="terminal-body">
+        <div class="terminal-output" id="terminal-output"></div>
+      </div>
+
+    </div>
+
+    <!-- Navigation -->
+    <div class="nav-area">
+      <div class="slide-dots" id="slide-dots"></div>
+      <div class="nav-row">
+        <button class="btn-skip" id="btn-skip">[ PASSER L'INTRO ]</button>
+        <button class="btn-nav" id="btn-next">▶ &nbsp; SUIVANT</button>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="js/intro.js"></script>
+</body>
+
+</html>

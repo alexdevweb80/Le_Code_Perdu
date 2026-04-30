@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Le Code Perdu — Initialisation</title>
+  <meta name="description" content="Écran de chargement de Le Code Perdu, un jeu post-apocalyptique cyberpunk." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=VT323&display=swap"
+    rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- ─── Couches d'arrière-plan ─── -->
+  <div class="bg"></div>
+  <div class="scanlines"></div>
+  <div class="noise"></div>
+  <div class="vignette"></div>
+  <div class="crt"></div>
+
+  <!-- ─── Coins décoratifs (brackets) ─── -->
+  <div class="corner corner-tl"></div>
+  <div class="corner corner-tr"></div>
+  <div class="corner corner-bl"></div>
+  <div class="corner corner-br"></div>
+
+  <!-- ─── HUD supérieur ─── -->
+  <div class="hud-top">
+    <span>SYS://CODE_PERDU v4.2.1 — <span class="blink">█</span></span>
+    <span id="hud-time" class="hud-right">--:--:--</span>
+  </div>
+
+  <!-- ─── HUD inférieur ─── -->
+  <div class="hud-bottom">
+    <span>SECTOR: 7G — ZONE CONTAMINÉE</span>
+    <span class="hud-right">ENC: AES-512 | AUTH: BIOMETRIC</span>
+  </div>
+
+  <!-- ─── Curseur personnalisé ─── -->
+  <div class="cursor" id="cursor"></div>
+
+  <!-- ─── Contenu principal ─── -->
+  <div class="screen screen-flicker" id="mainScreen">
+    <div class="content">
+
+      <!-- Badge classification -->
+      <div class="classified">⚠ ACCÈS CLASSIFIÉ ⚠</div>
+
+      <!-- Titre avec effet glitch néon -->
+      <div class="title-wrap">
+        <h1 class="title" data-text="LE CODE PERDU" id="mainTitle">LE CODE PERDU</h1>
+      </div>
+      <p class="tagline">// PROTOCOLE DE RÉCUPÉRATION INITIÉ //</p>
+
+      <!-- Compte à rebours -->
+      <div class="timer-section">
+        <div class="timer-label">▶ TEMPS AVANT DÉCOMPRESSION SYSTÈME</div>
+        <div class="timer-display" id="timer">00:59</div>
+      </div>
+
+      <!-- Barre de chargement -->
+      <div class="progress-wrap">
+        <div class="progress-header">
+          <span>CHARGEMENT DES SYSTÈMES</span>
+          <span id="pct">0%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progressFill"></div>
+          <div class="progress-scan"></div>
+        </div>
+      </div>
+
+      <!-- Terminal de logs -->
+      <div class="log-terminal" id="logTerminal"></div>
+
+      <!-- Bouton START (affiché après le chargement) -->
+      <button class="btn-start" id="btnStart" onclick="launchGame()">
+        ▶ &nbsp; START &nbsp; ▶
+      </button>
+
+    </div>
+  </div>
+
+  <!-- Script -->
+  <script src="js/main.js"></script>
+</body>
+
+</html>
