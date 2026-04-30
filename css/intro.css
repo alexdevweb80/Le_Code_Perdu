@@ -119,8 +119,9 @@ html, body {
    ═══════════════════════════════════ */
 .terminal-window {
   width: min(860px, 94vw);
-  /* Prend tout l'espace dispo entre HUDs et nav */
-  max-height: calc(100vh - 175px);
+  flex: 1; /* S'adapte parfaitement à l'espace sans pousser les boutons dehors */
+  min-height: 0; /* Empêche le débordement flex */
+  max-height: 800px;
   display: flex;
   flex-direction: column;
   background: rgba(2, 5, 12, 0.96);
@@ -337,7 +338,6 @@ html, body {
   .screen { padding: 38px 12px 46px; gap: 10px; }
   .terminal-window {
     width: 96vw;
-    max-height: calc(100vh - 155px);
   }
   .terminal-body { padding: 10px 14px 14px; }
   .term-line { font-size: 11.5px; line-height: 1.75; }
@@ -365,7 +365,6 @@ html, body {
   /* Terminal */
   .terminal-window {
     width: 98vw;
-    max-height: calc(100vh - 145px);
   }
   .terminal-header { height: 30px; padding: 0 8px; gap: 7px; }
   .ctrl { width: 8px; height: 8px; }
@@ -392,7 +391,6 @@ html, body {
 
 /* ── Très petit mobile (≤ 360px) ── */
 @media (max-width: 360px) {
-  .terminal-window { max-height: calc(100vh - 138px); }
   .terminal-body { padding: 6px 8px 10px; }
   .term-line { font-size: 9.5px; line-height: 1.65; }
   .terminal-path { display: none; }
@@ -406,7 +404,6 @@ html, body {
   .hud-top  { height: 26px; }
   .hud-bottom { height: 24px; }
   .screen { padding: 28px 8px 36px; gap: 6px; }
-  .terminal-window { max-height: calc(100vh - 120px); }
   .terminal-header { height: 26px; }
   .terminal-body { padding: 6px 10px; }
   .term-line { font-size: 10px; line-height: 1.6; }
@@ -417,7 +414,6 @@ html, body {
 
 /* ── Très petite hauteur (≤ 380px) ── */
 @media (max-height: 380px) {
-  .terminal-window { max-height: calc(100vh - 110px); }
   .terminal-header { height: 22px; }
   .terminal-body { padding: 4px 8px; }
   .term-line { font-size: 9px; line-height: 1.55; }
