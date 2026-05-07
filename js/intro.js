@@ -280,7 +280,7 @@ function nextSlide() {
 function launchGame() {
   document.body.style.transition = 'opacity 1.4s ease';
   document.body.style.opacity = '0';
-  setTimeout(() => { window.location.href = 'game.html'; }, 1500);
+  setTimeout(() => { window.location.href = '404.html'; }, 1500);
 }
 
 /* ─── Construction des points ─── */

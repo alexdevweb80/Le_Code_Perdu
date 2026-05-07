@@ -24,7 +24,7 @@ html, body {
 /* ─── Background ─── */
 .bg {
   position: fixed; inset: 0; z-index: 0;
-  background: url('../assets/imageIntro.png') center / cover no-repeat;
+  background: url('../assets/codeperdu2.png') center / cover no-repeat;
   filter: brightness(0.18) saturate(1.3) hue-rotate(210deg);
 }
 .scanlines {

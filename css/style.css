@@ -33,7 +33,7 @@ html, body {
   position: fixed;
   inset: 0;
   z-index: 0;
-  background: url('../assets/imageIntro.png') center center / cover no-repeat;
+  background: url('../assets/codeperdu2.png') center center / cover no-repeat;
   filter: brightness(0.38) saturate(1.6) hue-rotate(200deg);
   animation: bgPulse 8s ease-in-out infinite alternate;
 }
